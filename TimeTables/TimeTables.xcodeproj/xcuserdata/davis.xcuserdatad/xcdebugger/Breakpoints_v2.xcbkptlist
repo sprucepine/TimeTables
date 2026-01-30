@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "CCA63C08-4ED1-440E-BBCB-5B91C63B5685"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DA613573-F531-4A86-8063-DEC6A9E61F4A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../../../../var/folders/mk/yg35d6gj0ydb3tmjf3q7zm8h0000gn/T/swift-generated-sources/@__swiftmacro_10TimeTables0019EditTimeswift_DJEEdfMX17_0_33_D31D7E28B13A029E90B2D504FE4A571ELl7PreviewfMf_.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1"
+            endingLineNumber = "1"
+            landmarkName = "$s10TimeTables0019EditTimeswift_DJEEdfMX17_0_33_D31D7E28B13A029E90B2D504FE4A571ELl7PreviewfMf_15PreviewRegistryfMu_"
+            landmarkType = "37">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
